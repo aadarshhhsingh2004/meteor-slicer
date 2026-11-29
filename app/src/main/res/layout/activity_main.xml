@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#1A1A2E">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="☄️ Meteor Slicer"
+        android:textSize="28sp"
+        android:textColor="#E0E0FF"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Auto-slices meteors · Avoids skulls"
+        android:textSize="14sp"
+        android:textColor="#9090BB"
+        android:layout_marginBottom="40dp"/>
+
+    <!-- Step 1 -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="STEP 1 — Enable Accessibility Service"
+        android:textSize="12sp"
+        android:textColor="#7070AA"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnAccessibility"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Open Accessibility Settings"
+        android:backgroundTint="#6200EE"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Step 2 -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="STEP 2 — Grant Screen Capture"
+        android:textSize="12sp"
+        android:textColor="#7070AA"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnStartStop"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/btn_start"
+        android:backgroundTint="#03DAC5"
+        android:textColor="#000000"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Status -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/status_idle"
+        android:textSize="13sp"
+        android:textColor="#AAAACC"
+        android:gravity="center"
+        android:padding="12dp"
+        android:background="#2A2A4A"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="After starting: switch to the Slice app and open the meteor mini-game. The slicer runs automatically."
+        android:textSize="12sp"
+        android:textColor="#666688"
+        android:gravity="center"/>
+
+</LinearLayout>

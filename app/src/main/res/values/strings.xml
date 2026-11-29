@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Meteor Slicer</string>
+    <string name="accessibility_service_label">Meteor Slicer</string>
+    <string name="accessibility_service_description">Auto-slices meteors in Slice app mini-game. Enable to start.</string>
+    <string name="btn_start">START SLICER</string>
+    <string name="btn_stop">STOP SLICER</string>
+    <string name="status_idle">Status: Idle — enable Accessibility first</string>
+    <string name="status_running">Status: RUNNING — switch to Slice app</string>
+    <string name="status_stopped">Status: Stopped</string>
+    <string name="permission_projection">Screen capture permission needed</string>
+</resources>
