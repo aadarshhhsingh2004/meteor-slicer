@@ -4,12 +4,12 @@ plugins {
 
 android {
     namespace 'com.noob.meteorslicer'
-    compileSdk 36  // Android 16
+    compileSdk 36
 
     defaultConfig {
         applicationId "com.noob.meteorslicer"
-        minSdk 30        // Android 11 minimum (GestureDescription reliable from 11+)
-        targetSdk 36     // Android 16
+        minSdk 30
+        targetSdk 36
         versionCode 1
         versionName "1.0"
     }
